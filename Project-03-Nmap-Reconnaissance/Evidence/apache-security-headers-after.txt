@@ -1,0 +1,23 @@
+===== SUCCESSFUL RESPONSE =====
+HTTP/1.1 200 OK
+Date: Sat, 12 Dec 2026 23:14:18 GMT
+Server: Apache/2.4.58 (Ubuntu)
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Referrer-Policy: strict-origin-when-cross-origin
+Last-Modified: Sat, 14 Mar 2026 06:50:46 GMT
+ETag: "29af-64cf667bf3ceb"
+Accept-Ranges: bytes
+Content-Length: 10671
+Vary: Accept-Encoding
+Content-Type: text/html
+
+
+===== NOT FOUND RESPONSE =====
+HTTP/1.1 404 Not Found
+Date: Sat, 12 Dec 2026 23:14:18 GMT
+Server: Apache/2.4.58 (Ubuntu)
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Referrer-Policy: strict-origin-when-cross-origin
+Content-Type: text/html; charset=iso-8859-1

@@ -1,0 +1,19 @@
+===== APACHE HEADER MODULE =====
+Headers module not loaded
+
+===== SECURITY HEADER CONFIGURATION =====
+/etc/apache2/conf-enabled/security.conf:51:#Header set X-Content-Type-Options: "nosniff"
+/etc/apache2/conf-enabled/security.conf:58:#Header set Content-Security-Policy "frame-ancestors 'self';"
+/etc/apache2/conf-available/security.conf:51:#Header set X-Content-Type-Options: "nosniff"
+/etc/apache2/conf-available/security.conf:58:#Header set Content-Security-Policy "frame-ancestors 'self';"
+
+===== HTTP RESPONSE HEADERS =====
+HTTP/1.1 200 OK
+Date: Sat, 12 Dec 2026 23:07:27 GMT
+Server: Apache/2.4.58 (Ubuntu)
+Last-Modified: Sat, 14 Mar 2026 06:50:46 GMT
+ETag: "29af-64cf667bf3ceb"
+Accept-Ranges: bytes
+Content-Length: 10671
+Vary: Accept-Encoding
+Content-Type: text/html
