@@ -1,0 +1,14 @@
+UFW FINAL VALIDATION
+Status: active
+Logging: on (low)
+Default incoming: deny
+Default outgoing: allow
+Routed traffic: disabled
+
+SSH RULES:
+TCP/22 ALLOW IN from AUTHORIZED_KALI_IPV4
+TCP/22 ALLOW IN from AUTHORIZED_KALI_IPV6
+
+Assessment:
+SSH access is restricted to explicitly authorised IPv4 and IPv6
+source addresses. Original network addresses have been redacted.

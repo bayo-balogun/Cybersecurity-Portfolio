@@ -1,0 +1,26 @@
+SSH CONNECTIVITY VALIDATION
+Target: UBUNTU_SSH_SERVER
+Service: SSH
+Port: TCP/22
+
+IPv4 TEST
+Tool: Netcat
+Source: AUTHORISED_KALI_IPV4
+Observed result: TCP/22 open
+
+IPv6 TEST
+Tool: Nmap
+Command:
+sudo nmap -6 -Pn -sS -p 22 --reason -e eth1 \
+-S AUTHORIZED_KALI_IPV6 UBUNTU_SERVER_IPV6
+
+Observed result:
+22/tcp open ssh syn-ack
+
+Assessment:
+SSH connectivity was confirmed from the authorised lab source
+over both IPv4 and IPv6.
+
+Note:
+The IPv6 Nmap result is documented from the observed lab test.
+Placeholders are used instead of actual network addresses.

@@ -1,0 +1,20 @@
+UFW BLOCKED SSH TRAFFIC
+Source: Sanitised summary of kernel firewall logs
+Date: 2026-12-12
+
+Observed events:
+- Nine TCP SYN records matched SSH destination port 22.
+- Firewall action: UFW BLOCK.
+- Incoming interface: LAB_INTERFACE.
+- Source: NON_ALLOWLISTED_SOURCE_IPV4.
+- Destination: UBUNTU_SSH_SERVER_IPV4.
+- Protocol: TCP.
+- Destination port: 22.
+
+Analyst interpretation:
+UFW blocked repeated SSH connection attempts from a source
+outside the configured SSH allowlist.
+
+The source identity was not established.
+Unrelated multicast records were excluded.
+MAC addresses and private network identifiers were redacted.

@@ -1,0 +1,14 @@
+SSH AUTHENTICATION TIMELINE
+System: UBUNTU_SSH_SERVER
+Account: LAB_USER
+Source: LAB_SOURCE_IPV4
+
+2026-11-08 11:22:54 - Authentication failure recorded.
+2026-11-08 11:22:56 - Failed password for LAB_USER.
+2026-11-08 11:29:07 - Accepted password for LAB_USER.
+2026-11-08 11:29:07 - SSH session opened.
+
+Analyst note:
+The events show failed authentication followed by successful
+authentication. They do not independently establish brute-force
+activity, attacker identity, or account compromise.

@@ -1,0 +1,17 @@
+EFFECTIVE OPENSSH CONFIGURATION
+Source: sshd -T
+System: UBUNTU_SSH_SERVER
+
+port 22
+maxauthtries 6
+permitrootlogin without-password
+pubkeyauthentication yes
+passwordauthentication yes
+x11forwarding yes
+allowtcpforwarding yes
+allowagentforwarding yes
+
+Assessment:
+Password authentication is enabled alongside public-key authentication.
+Root password login is prohibited under the observed setting.
+Forwarding options require review against operational requirements.
