@@ -12,16 +12,27 @@ My focus is on understanding how systems work, identifying security weaknesses, 
 
 ## Technical Learning Areas
 
+### Network and Infrastructure Security
 - Network fundamentals and protocol analysis
 - Network reconnaissance and service enumeration
 - Linux security and administration
 - Linux privilege-escalation assessment
 - SSH security and hardening
 - Windows security and event analysis
+
+### Penetration Testing and Application Security
 - Web application security
 - Vulnerability assessment
 - Penetration-testing methodologies
 - Security scripting and automation
+
+### Cloud Security — Learning Track
+- Cloud computing fundamentals and shared responsibility
+- Cloud identity and access management (IAM)
+- Cloud networking and infrastructure security
+- Cloud storage security and access controls
+- Cloud security monitoring, logging and auditing
+- Cloud security assessment and hardening
 
 ## Projects
 
