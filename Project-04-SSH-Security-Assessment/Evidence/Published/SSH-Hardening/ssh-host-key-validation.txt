@@ -1,0 +1,53 @@
+PROJECT 04 - SSH HOST-KEY VALIDATION
+=====================================
+
+OBJECTIVE
+---------
+Validate the identity consistency of the Ubuntu SSH server
+using its ED25519 host-key fingerprint.
+
+VALIDATION METHOD
+-----------------
+1. Obtain the ED25519 host-key fingerprint locally from
+   the Ubuntu console.
+2. Retrieve the remote ED25519 public host key using
+   ssh-keyscan from Kali.
+3. Calculate the remote key fingerprint using ssh-keygen.
+4. Compare the locally obtained and remotely calculated
+   fingerprints.
+
+RESULT
+------
+Algorithm: ED25519
+
+Local Ubuntu console fingerprint:
+SHA256:yOVqhVartcbfXK5Fkkv6v+9p/7Vtr1+bDSvaRSVmY+I
+
+Remote Kali-observed fingerprint:
+SHA256:yOVqhVartcbfXK5Fkkv6v+9p/7Vtr1+bDSvaRSVmY+I
+
+Comparison: MATCH
+
+ASSESSMENT
+----------
+The local and remote ED25519 host-key fingerprints
+matched exactly.
+
+This provides evidence that the remote SSH host key
+was consistent with the key independently obtained
+from the Ubuntu console during this assessment.
+
+IMPORTANT SECURITY NOTE
+-----------------------
+ssh-keyscan retrieves a public host key but does not
+independently establish that the key belongs to the
+intended server.
+
+Trust was established by comparing the remote
+fingerprint against the independently obtained
+local console fingerprint.
+
+CONCLUSION
+----------
+The SSH server's observed ED25519 host-key fingerprint
+matched the independently verified local fingerprint.

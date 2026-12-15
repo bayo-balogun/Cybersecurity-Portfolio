@@ -1,0 +1,76 @@
+PROJECT 04 - IPV6 SOURCE-ADDRESS ACCESS CONTROL
+================================================
+
+OBJECTIVE
+---------
+Assess how source-address-specific firewall rules affect
+SSH reachability over IPv6.
+
+TEST ENVIRONMENT
+----------------
+Scanner: Kali Linux
+Target: Ubuntu Linux
+Interface: eth1
+Service tested: TCP/22 (SSH)
+Tool: Nmap 7.95
+
+TEST 1: ROUTE SOURCE SELECTION
+------------------------------
+The route lookup selected Kali's temporary IPv6 address
+as the default source address when communicating with
+the Ubuntu target over eth1.
+
+TEST 2: AUTHORISED SOURCE ADDRESS
+---------------------------------
+Source address: Stable, allowlisted Kali IPv6
+Target address: Ubuntu global IPv6
+
+Nmap result:
+22/tcp open ssh
+Reason: syn-ack
+
+Interpretation:
+The target accepted the TCP connection attempt from the
+explicitly selected, authorised source address.
+
+TEST 3: DEFAULT TEMPORARY SOURCE ADDRESS
+----------------------------------------
+Source address: Automatically selected temporary Kali IPv6
+Target address: Ubuntu global IPv6
+
+Nmap result:
+22/tcp filtered ssh
+Reason: no-response
+
+Interpretation:
+The scanner received no TCP response from the target
+when using the automatically selected temporary source.
+
+ASSESSMENT
+----------
+The successful and filtered scan results are consistent
+with source-address-specific IPv6 firewall filtering.
+
+The route lookup showed that Kali selected a temporary
+IPv6 address by default, while the successful test
+explicitly used the stable, allowlisted address.
+
+This demonstrates why IPv6 firewall rules must account
+for source-address selection and address privacy features.
+
+LIMITATIONS
+-----------
+Nmap's filtered state indicates that no response was
+received. It does not independently identify the firewall
+rule responsible.
+
+The findings are limited to the tested host, interface,
+source addresses, and SSH service.
+
+No unauthorised access was attempted.
+
+CONCLUSION
+----------
+IPv6 SSH reachability depended on the source address used.
+The stable allowlisted address succeeded, while the
+automatically selected temporary address was filtered.

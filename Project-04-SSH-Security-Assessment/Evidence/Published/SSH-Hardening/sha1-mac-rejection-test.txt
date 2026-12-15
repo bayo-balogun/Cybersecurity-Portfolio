@@ -1,0 +1,15 @@
+PROJECT 04 - SSH SHA-1 MAC REJECTION TEST
+==========================================
+
+Client MAC proposal:
+Client cipher: aes128-ctr
+hmac-sha1
+
+Server MAC proposal:
+UMAC and SHA-2 based algorithms only
+
+Key exchange selected:
+debug1: kex: algorithm: sntrup761x25519-sha512@openssh.com
+
+Server negotiation response:
+Unable to negotiate with [LAB-TARGET-IP] port 22: no matching MAC found. Their offer: umac-128-etm@openssh.com,umac-64-etm@openssh.com,hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,umac-128@openssh.com,umac-64@openssh.com,hmac-sha2-256,hmac-sha2-512

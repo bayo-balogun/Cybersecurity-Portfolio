@@ -1,0 +1,11 @@
+# Nmap 7.95 scan initiated Mon Dec 14 15:11:21 2026 as: /usr/lib/nmap/nmap -sV -p 22 -n --reason -oA project04-ssh-version [LAB-TARGET-IP]
+Nmap scan report for [LAB-TARGET-IP]
+Host is up, received arp-response (0.00100s latency).
+
+PORT   STATE SERVICE REASON         VERSION
+22/tcp open  ssh     syn-ack ttl 64 OpenSSH 9.6p1 Ubuntu 3ubuntu13.20 (Ubuntu Linux; protocol 2.0)
+MAC Address: [LAB-MAC] (VMware)
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Dec 14 15:11:22 2026 -- 1 IP address (1 host up) scanned in 0.48 seconds

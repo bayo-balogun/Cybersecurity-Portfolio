@@ -1,0 +1,9 @@
+# Nmap 7.95 scan initiated Mon Dec 14 15:09:10 2026 as: /usr/lib/nmap/nmap -sS -n --reason -oA project04-baseline [LAB-TARGET-IP]
+Nmap scan report for [LAB-TARGET-IP]
+Host is up, received arp-response (0.00085s latency).
+Not shown: 999 filtered tcp ports (no-response)
+PORT   STATE SERVICE REASON
+22/tcp open  ssh     syn-ack ttl 64
+MAC Address: [LAB-MAC] (VMware)
+
+# Nmap done at Mon Dec 14 15:09:15 2026 -- 1 IP address (1 host up) scanned in 4.96 seconds

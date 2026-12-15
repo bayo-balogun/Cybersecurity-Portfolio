@@ -1,0 +1,63 @@
+PROJECT 04 - SSH AUTHENTICATION HARDENING
+==========================================
+
+TEST 1: PUBLIC-KEY AUTHENTICATION
+---------------------------------
+Client authentication method: ED25519 public key
+Server response: Public key accepted
+Authentication result: SUCCESS
+Session establishment: SUCCESS
+Remote account verification: SUCCESS
+Remote hostname verification: SUCCESS
+SSH session exit status: 0
+
+TEST 2: PASSWORD AUTHENTICATION
+-------------------------------
+Client authentication method: Password only
+Public-key authentication: Disabled for this test
+Keyboard-interactive authentication: Disabled for this test
+Server authentication offer: publickey
+Authentication result: REJECTED
+
+TEST 3: DIRECT ROOT SSH LOGIN
+-----------------------------
+Requested account: root
+Client authentication method: Public key
+Server authentication offer: publickey
+Authentication result: REJECTED
+
+EFFECTIVE SERVER AUTHENTICATION POLICY
+--------------------------------------
+PermitRootLogin: no
+PubkeyAuthentication: yes
+PasswordAuthentication: no
+KbdInteractiveAuthentication: no
+MaxAuthTries: 6
+
+SERVICE VALIDATION
+------------------
+ssh.socket: active
+ssh.service: active
+
+ASSESSMENT
+----------
+The SSH server successfully authenticated the authorised
+client using ED25519 public-key authentication.
+
+Password authentication was not offered by the server
+during the negative authentication test.
+
+Direct root SSH login was rejected. The effective server
+configuration explicitly prohibits root SSH login.
+
+The observed behaviour is consistent with the effective
+SSH authentication policy.
+
+PUBLISHED EVIDENCE
+------------------
+project04-final-auth-policy.txt
+authentication-validation-summary.txt
+
+Supporting raw client diagnostics are retained separately
+in the local lab environment and are not included in this
+publication.
