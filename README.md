@@ -8,13 +8,14 @@ My focus is on understanding how systems work, identifying security weaknesses, 
 
 ## Career Focus
 
-**Penetration Testing | Ethical Hacking | Cybersecurity**
+**Penetration Testing | Ethical Hacking | Cloud Security | Cybersecurity**
 
 ## Technical Learning Areas
 
 - Network fundamentals and protocol analysis
 - Network reconnaissance and service enumeration
 - Linux security and administration
+- Linux privilege-escalation assessment
 - SSH security and hardening
 - Windows security and event analysis
 - Web application security
@@ -30,6 +31,7 @@ My focus is on understanding how systems work, identifying security weaknesses, 
 | Project 02 – SSH Investigation | SSH authentication investigation and Linux firewall hardening | Completed |
 | Project 03 – Nmap Reconnaissance | Network discovery, port scanning and service enumeration | Completed |
 | Project 04 – SSH Security Assessment | SSH configuration assessment, authentication hardening and security validation | Completed |
+| Project 05 – Linux Privilege Escalation Assessment | User privileges, filesystem permissions, SUID/SGID binaries, capabilities, scheduled tasks, writable paths and service permissions | Completed |
 
 ## Tools and Technologies
 
@@ -37,7 +39,7 @@ My focus is on understanding how systems work, identifying security weaknesses, 
 - **Network analysis:** ip, ping, tracepath, ss, tcpdump
 - **DNS and connectivity:** dig, nslookup, resolvectl, curl
 - **Reconnaissance:** Nmap
-- **Linux security:** OpenSSH, UFW, systemctl
+- **Linux security:** OpenSSH, UFW, systemctl, sudo, find, getcap, dpkg
 - **Scripting:** Python
 - **Version control:** Git and GitHub
 - **Windows investigation:** Command Prompt and PowerShell
