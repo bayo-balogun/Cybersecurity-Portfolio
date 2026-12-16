@@ -44,6 +44,25 @@ My focus is on understanding how systems work, identifying security weaknesses, 
 | Project 04 – SSH Security Assessment | SSH configuration assessment, authentication hardening and security validation | Completed |
 | Project 05 – Linux Privilege Escalation Assessment | User privileges, filesystem permissions, SUID/SGID binaries, capabilities, scheduled tasks, writable paths and service permissions | Completed |
 
+## Laboratory Environment
+
+I maintain a multi-platform laboratory environment for practical
+cybersecurity learning, authorised security testing, system
+investigation and defensive security exercises.
+
+| Platform | Intended Laboratory Use |
+|---|---|
+| Kali Linux | Penetration testing and network reconnaissance |
+| Parrot Security OS | Security testing and analysis |
+| Ubuntu Linux | Linux administration and security |
+| Windows Server 2019 | Windows server administration |
+| Windows Server 2022 | Active Directory and enterprise security |
+| Windows 11 | Endpoint security and investigation |
+| Android | Mobile security fundamentals |
+
+These systems support controlled laboratory exercises.
+Not all systems are necessarily running simultaneously.
+
 ## Tools and Technologies
 
 - **Operating systems:** Ubuntu Linux, Kali Linux, Windows
