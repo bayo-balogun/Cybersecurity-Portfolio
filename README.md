@@ -19,6 +19,8 @@ My focus is on understanding how systems work, identifying security weaknesses, 
 - Linux privilege-escalation assessment
 - SSH security and hardening
 - Windows security and event analysis
+- Active Directory security and administration
+- Identity and Access Management (IAM)
 
 ### Penetration Testing and Application Security
 - Web application security
@@ -38,11 +40,13 @@ My focus is on understanding how systems work, identifying security weaknesses, 
 
 | Project | Description | Status |
 |---|---|---|
-| Project 01 – Network Fundamentals and Protocol Analysis | Network interfaces, routing, DNS, packet capture, listening services and firewall review | Completed |
-| Project 02 – SSH Investigation | SSH authentication investigation and Linux firewall hardening | Completed |
-| Project 03 – Nmap Reconnaissance | Network discovery, port scanning and service enumeration | Completed |
-| Project 04 – SSH Security Assessment | SSH configuration assessment, authentication hardening and security validation | Completed |
-| Project 05 – Linux Privilege Escalation Assessment | User privileges, filesystem permissions, SUID/SGID binaries, capabilities, scheduled tasks, writable paths and service permissions | Completed |
+| [Project 01 – Network Fundamentals and Protocol Analysis](Project-01-Network-Fundamentals/) | Network interfaces, routing, DNS, packet capture, listening services and firewall review | Completed |
+| [Project 02 – SSH Investigation](Project-02-SSH-Investigation/) | SSH authentication investigation and Linux firewall hardening | Completed |
+| [Project 03 – Nmap Reconnaissance](Project-03-Nmap-Reconnaissance/) | Network discovery, port scanning and service enumeration | Completed |
+| [Project 04 – SSH Security Assessment](Project-04-SSH-Security-Assessment/) | SSH configuration assessment, authentication hardening and security validation | Completed |
+| [Project 05 – Linux Privilege Escalation Assessment](Project-05-Linux-Privilege-Escalation/) | User privileges, filesystem permissions, SUID/SGID binaries, capabilities, scheduled tasks, writable paths and service permissions | Completed |
+| [Project 06 – Windows Security Assessment](Project-06-Windows-Security-Assessment/) | Windows endpoint security assessment, account and password policy, firewall configuration, Microsoft Defender and application security | Completed |
+| [Project 07 – Active Directory Security Assessment](Project-07-Active-Directory-Security-Assessment/) | Active Directory baseline, privileged access, password policy, auditing, Kerberos, delegation, ACLs, LDAP security and replication | Completed |
 
 ## Laboratory Environment
 
@@ -65,14 +69,15 @@ Not all systems are necessarily running simultaneously.
 
 ## Tools and Technologies
 
-- **Operating systems:** Ubuntu Linux, Kali Linux, Windows
+- **Operating systems:** Ubuntu Linux, Kali Linux, Parrot Security OS, Windows
 - **Network analysis:** ip, ping, tracepath, ss, tcpdump
 - **DNS and connectivity:** dig, nslookup, resolvectl, curl
 - **Reconnaissance:** Nmap
 - **Linux security:** OpenSSH, UFW, systemctl, sudo, find, getcap, dpkg
-- **Scripting:** Python
+- **Windows security and investigation:** PowerShell, Windows Defender, Windows Firewall, Event Viewer
+- **Active Directory assessment:** Active Directory PowerShell module, auditpol, repadmin, LDAP queries, Group Policy inspection
+- **Scripting:** Python, PowerShell
 - **Version control:** Git and GitHub
-- **Windows investigation:** Command Prompt and PowerShell
 
 ## Practical Approach
 
